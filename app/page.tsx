@@ -7,6 +7,7 @@ import { certifications } from '../data/certifications'
 import { articles, mediumUrl } from '../data/writing'
 import { education } from '../data/education'
 import { achievements } from '../data/achievements'
+import { career } from '../data/career'
 import Chapter from './sections/Chapter'
 import Effects from './sections/Effects'
 import HeroVideo from './sections/HeroVideo'
@@ -38,6 +39,8 @@ const terminalScript: TerminalStep[] = [
 ]
 
 const INTRO_VIDEO = '/hero-video.mp4'
+
+const longestStep = Math.max(...career.map((step) => step.months))
 
 const ext = { target: '_blank', rel: 'noopener noreferrer' } as const
 
@@ -101,6 +104,9 @@ export default function Home() {
               <h2 data-reveal="1">
                 Hi, I&apos;m <em>{profile.firstName}</em>
               </h2>
+              <p className="about-intro" data-reveal="1">
+                {profile.intro}
+              </p>
               {profile.about.map((paragraph) => (
                 <p className="lead" data-reveal="2" key={paragraph}>
                   {paragraph}
@@ -124,6 +130,21 @@ export default function Home() {
                 </div>
               ))}
             </div>
+          </div>
+          <div className="career" data-reveal="1" data-hides-caption="">
+            <p className="career-title">Where I&apos;ve worked</p>
+            <ol>
+              {career.map((step) => (
+                <li key={step.period} className={step.current ? 'now' : undefined} style={{ flexGrow: step.months }}>
+                  <a href="#experience">
+                    <i aria-hidden="true" style={{ '--share': step.months / longestStep } as React.CSSProperties} />
+                    <b>{step.org}</b>
+                    <span>{step.role}</span>
+                    <small>{step.period}</small>
+                  </a>
+                </li>
+              ))}
+            </ol>
           </div>
         </section>
 

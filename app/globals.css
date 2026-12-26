@@ -286,6 +286,11 @@ p.lead.center {
   max-width: 340px;
   pointer-events: none;
   text-shadow: 0 2px 16px rgba(0, 0, 0, 0.9);
+  transition: opacity 0.25s;
+}
+
+.chapter.covered {
+  opacity: 0;
 }
 
 .chapter-num {
@@ -888,6 +893,108 @@ p.lead.center {
 
 #about h2 {
   font-size: clamp(40px, 5vw, 72px);
+}
+
+.about-intro {
+  margin-top: 20px;
+  font-size: clamp(18px, 1.6vw, 22px);
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+/* Career strip: each bar is as long as the time spent in the role */
+.career {
+  width: 100%;
+  max-width: 968px;
+  margin: 56px auto 0;
+}
+
+.career-title {
+  margin-bottom: 18px;
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.career ol {
+  display: flex;
+  gap: 6px;
+  list-style: none;
+}
+
+.career li {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.career a {
+  display: block;
+  padding-right: 14px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.career i {
+  display: block;
+  height: 5px;
+  margin-bottom: 16px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.22);
+  transform-origin: left;
+  transition: background 0.3s, transform 0.9s var(--ease) 0.25s;
+}
+
+.career .now i {
+  background: var(--accent);
+}
+
+.js .career[data-reveal]:not([data-shown]) i {
+  transform: scaleX(0);
+}
+
+.career a:hover i,
+.career a:focus-visible i {
+  background: var(--accent-light);
+}
+
+.career b {
+  display: block;
+  font-family: var(--serif);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.career span,
+.career small {
+  display: block;
+  margin-top: 4px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.career small {
+  font-family: var(--mono);
+  font-size: 12px;
+}
+
+@media (max-width: 700px) {
+  .career ol {
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .career i {
+    width: calc(var(--share) * 100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .career i {
+    transition: none;
+  }
 }
 
 .about-copy p.lead + p.lead {

@@ -1,12 +1,15 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { stageFrames, stages } from '../../data/stages'
 import { activeSectionIndex, stageState } from './motion'
 
 /** Bottom-left caption naming the stage (01 / 04 Meet Niluka …) for the section in view. */
 export default function Chapter() {
   const [stage, setStage] = useState(0)
+  const ref = useRef<HTMLDivElement>(null)
+  // True while content marked data-hides-caption is behind the caption, so the two never overlap.
+  const [covered, setCovered] = useState(false)
 
   useEffect(() => {
     let section = 0
@@ -16,6 +19,14 @@ export default function Chapter() {
       section = activeSectionIndex(section)
       stageState.current = section
       setStage(stageFrames[section].stage)
+      const box = ref.current?.getBoundingClientRect()
+      setCovered(
+        !!box &&
+          Array.from(document.querySelectorAll('[data-hides-caption]')).some((el) => {
+            const r = el.getBoundingClientRect()
+            return r.top < box.bottom && r.bottom > box.top - 12
+          }),
+      )
     }
     const onScroll = () => {
       if (!raf) raf = requestAnimationFrame(update)
@@ -31,7 +42,7 @@ export default function Chapter() {
   }, [])
 
   return (
-    <div className="chapter" aria-hidden="true">
+    <div className={`chapter${covered ? ' covered' : ''}`} aria-hidden="true" ref={ref}>
       <span className="chapter-num">
         {String(stage + 1).padStart(2, '0')} / {String(stages.length).padStart(2, '0')}
         <span className="chapter-ticks">

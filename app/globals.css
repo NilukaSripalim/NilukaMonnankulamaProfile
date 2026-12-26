@@ -2525,3 +2525,87 @@ section .face.back,
 #about .about-links a:focus-visible {
   background: rgba(201, 169, 110, 0.14);
 }
+
+/* Education, Certifications & Achievements: thicker glass over blurred colour */
+#credentials {
+  overflow-x: clip; /* the glow reaches past the cards */
+}
+
+#credentials .twocol {
+  position: relative;
+  isolation: isolate;
+}
+
+/* Colour orbs behind the cards; the cards' backdrop blur turns them into frosted light */
+#credentials .twocol::before {
+  content: '';
+  position: absolute;
+  inset: -50px -30px;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 14% 22%, rgba(90, 162, 255, 0.5), transparent 21%),
+    radial-gradient(circle at 53% 48%, rgba(169, 139, 255, 0.42), transparent 20%),
+    radial-gradient(circle at 90% 18%, rgba(53, 198, 216, 0.42), transparent 20%),
+    radial-gradient(circle at 22% 90%, rgba(201, 169, 110, 0.48), transparent 20%),
+    radial-gradient(circle at 84% 88%, rgba(62, 207, 154, 0.38), transparent 20%);
+  filter: blur(28px);
+}
+
+#credentials .glass.panel {
+  --tone: #7fb6ff;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(140deg, rgba(255, 255, 255, 0.17), rgba(255, 255, 255, 0.045) 42%, rgba(255, 255, 255, 0.09));
+  border-color: rgba(255, 255, 255, 0.24);
+  border-radius: 22px;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.38),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.08),
+    0 26px 50px -26px rgba(0, 0, 0, 0.9);
+  -webkit-backdrop-filter: blur(22px) saturate(150%);
+  backdrop-filter: blur(22px) saturate(150%);
+}
+
+#credentials .glass.panel:nth-child(2) {
+  --tone: #7fe3ef;
+}
+
+#credentials .glass.panel.wide {
+  --tone: #e8c992;
+}
+
+/* Diagonal reflection that slides across on hover */
+#credentials .glass.panel::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(112deg, transparent 32%, rgba(255, 255, 255, 0.09) 42%, rgba(255, 255, 255, 0.03) 50%, transparent 58%);
+  transform: translateX(-18%);
+  transition: transform 0.9s var(--ease);
+}
+
+#credentials .glass.panel:hover::before {
+  transform: translateX(32%);
+}
+
+#credentials .dg-ico {
+  color: var(--tone);
+  background: color-mix(in srgb, var(--tone) 16%, transparent);
+  border-color: color-mix(in srgb, var(--tone) 50%, transparent);
+}
+
+#credentials .cred-ico {
+  color: var(--tone);
+}
+
+#credentials .glass :is(small, .cred-text span) {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #credentials .glass.panel::before {
+    transition: none;
+  }
+}

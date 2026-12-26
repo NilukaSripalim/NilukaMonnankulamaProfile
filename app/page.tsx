@@ -152,7 +152,7 @@ export default function Home() {
             </p>
             <h2 data-reveal="1">Experience</h2>
             <p className="lead" data-reveal="2">
-              9+ years in quality engineering — from hands-on automation to leading QA strategy for identity and
+              10+ years in quality engineering — from hands-on automation to leading QA strategy for identity and
               security platforms.
             </p>
           </div>

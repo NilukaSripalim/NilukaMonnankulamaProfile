@@ -13,7 +13,7 @@ Below are the key visual moments from the portfolio worth capturing or sharing.
 - The tagline split across two lines: "Quality **engineered.** Systems trusted."
 - Eyebrow badge: "QA Test Lead · Automation Engineer"
 - Two CTAs: "View my work" and "Get in touch"
-- Stats rail on the right: 9+ / 95% / 50+
+- Stats rail on the right: 10+ / 95% / 50+
 - Scroll cue at bottom fading downward
 
 **Vibe:** Movie-title-card meets tech portfolio. Dark, gold-accented, premium.
@@ -27,7 +27,7 @@ Below are the key visual moments from the portfolio worth capturing or sharing.
 - "Hi, I'm **Niluka Sripali Monnankulama**" heading with gold gradient accent
 - Professional summary paragraph in light gray on dark
 - Three social buttons side by side: LinkedIn / GitHub / Email (gold borders on hover)
-- Stats panel on the right with gold numbers (9+ Years, 95% Coverage, 50+ Projects)
+- Stats panel on the right with gold numbers (10+ Years, 95% Coverage, 50+ Projects)
 
 **Vibe:** Clean, trustworthy, human. The social buttons add warmth.
 
@@ -77,7 +77,7 @@ Below are the key visual moments from the portfolio worth capturing or sharing.
 - 3 contact rows: LinkedIn (in/niluka-sripali-monnankulama-076b59b0), GitHub (nsmonnankulama), Email (monnankulamans@gmail.com)
 - Each row has icon + label + arrow that slides right on hover
 - Gold "Download Resume" button centered below
-- Subtitle: "Lead QA Engineer | SDET | Automation Architect · 9+ years of experience"
+- Subtitle: "Lead QA Engineer | SDET | Automation Architect · 10+ years of experience"
 
 **Vibe:** Polished, open, action-oriented.
 
@@ -105,7 +105,7 @@ Below are the key visual moments from the portfolio worth capturing or sharing.
 
 ## Alt Text Ideas for Accessibility (when posting images)
 - *"Dark portfolio hero with floating gold particles and tagline 'Quality engineered. Systems trusted.'"*
-- *"About section showing 9+ years of QA engineering experience with LinkedIn, GitHub, and email contact buttons."*
+- *"About section showing 10+ years of QA engineering experience with LinkedIn, GitHub, and email contact buttons."*
 - *"Skills grid with 5 categories including Test Automation, CI/CD, and AI-assisted QA."*
 - *"Three featured project cards with technology tags and GitHub links."*
 - *"Contact section with LinkedIn, GitHub, email links and a gold Download Resume button."*

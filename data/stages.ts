@@ -13,7 +13,7 @@ export interface Stage {
 }
 
 export const stages: Stage[] = [
-  { title: 'Meet Niluka', text: 'QA Automation Lead · 9+ years in quality engineering' },
+  { title: 'Meet Niluka', text: 'QA Automation Lead · 10+ years in quality engineering' },
   { title: 'Building the toolbox', text: 'Automation frameworks, pipelines and the teams that run them' },
   { title: 'AI innovation', text: 'AI-assisted testing, guardrails and security automation' },
   { title: "Let's talk", text: 'Open to QA leadership and automation conversations' },

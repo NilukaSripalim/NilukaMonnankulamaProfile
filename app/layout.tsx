@@ -10,13 +10,13 @@ const mono = JetBrains_Mono({ subsets: ['latin'], variable: '--font-mono' })
 export const metadata: Metadata = {
   title: 'Niluka Monnankulama — QA Automation Lead | SDET | Quality Engineering',
   description:
-    '9+ years of experience in QA Automation, Playwright, Cypress, API testing, CI/CD pipelines, cloud testing, and AI-assisted QA. Portfolio of Niluka Monnankulama.',
+    '10+ years of experience in QA Automation, Playwright, Cypress, API testing, CI/CD pipelines, cloud testing, and AI-assisted QA. Portfolio of Niluka Monnankulama.',
   metadataBase: new URL(siteUrl),
 
   openGraph: {
     title: 'Niluka Monnankulama — QA Automation Lead | SDET',
     description:
-      'Portfolio of Niluka Monnankulama. 9+ years building scalable automation frameworks and AI-driven QA systems.',
+      'Portfolio of Niluka Monnankulama. 10+ years building scalable automation frameworks and AI-driven QA systems.',
     url: siteUrl,
     siteName: 'Niluka Monnankulama Portfolio',
     locale: 'en_US',
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Niluka Monnankulama — QA Automation Lead',
     description:
-      '9+ years in QA automation, CI/CD pipelines, and test engineering.',
+      '10+ years in QA automation, CI/CD pipelines, and test engineering.',
   },
 
   robots: {

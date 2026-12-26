@@ -14,7 +14,6 @@ export const skillCategories: SkillCategory[] = [
       { name: 'Playwright (Advanced Framework Design)' },
       { name: 'Cypress (UI Automation)' },
       { name: 'Appium (Mobile Automation)' },
-      { name: 'Selenium (Enterprise Systems)' },
     ],
   },
   {
@@ -104,7 +103,6 @@ export const skillDiagrams: SkillDiagram[] = [
         nodes: [
           { id: 'pw', label: 'Playwright' },
           { id: 'cy', label: 'Cypress' },
-          { id: 'se', label: 'Selenium' },
         ],
       },
       { kind: 'layer', label: 'mob', nodes: [{ id: 'ap', label: 'Appium' }] },
@@ -122,7 +120,6 @@ export const skillDiagrams: SkillDiagram[] = [
     wires: [
       { from: 'pw', to: 'ap' },
       { from: 'cy', to: 'ap' },
-      { from: 'se', to: 'ap' },
       { from: 'ap', to: 'ts', kind: 'flow' },
       { from: 'ap', to: 'java', kind: 'flow' },
     ],

@@ -10,7 +10,7 @@ const mono = JetBrains_Mono({ subsets: ['latin'], variable: '--font-mono' })
 export const metadata: Metadata = {
   title: 'Niluka Monnankulama — QA Automation Lead | SDET | Quality Engineering',
   description:
-    '9+ years of experience in QA Automation, Playwright, Cypress, Selenium, API testing, CI/CD pipelines, cloud testing, and AI-assisted QA. Portfolio of Niluka Monnankulama.',
+    '9+ years of experience in QA Automation, Playwright, Cypress, API testing, CI/CD pipelines, cloud testing, and AI-assisted QA. Portfolio of Niluka Monnankulama.',
   metadataBase: new URL(siteUrl),
 
   openGraph: {

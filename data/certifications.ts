@@ -23,14 +23,8 @@ export interface CertificationItem {
   url?: string
 }
 
-// Shown in the Certifications panel, newest first.
-// Entries after the first are PLACEHOLDERS to preview the layout — replace them with your own
-// (and set real verification links) before publishing.
+// Shown in the Certifications panel.
 export const certifications: CertificationItem[] = [
+  { name: 'WSO2 Certified', detail: 'WSO2 / Choreo Labs · June 2021' },
   { name: 'Claude Code 101', detail: 'Practitioner · Completed' },
-  { name: 'Certification name', detail: 'Issuer · Month 20XX', url: '#credentials' },
-  { name: 'Certification name', detail: 'Issuer', url: '#credentials' },
-  { name: 'Course or certificate name', detail: 'Issuer via platform', url: '#credentials' },
-  { name: 'Course or certificate name', detail: 'Issuer via platform', url: '#credentials' },
-  { name: 'Course or certificate name', detail: 'Issuer via platform', url: '#credentials' },
 ]

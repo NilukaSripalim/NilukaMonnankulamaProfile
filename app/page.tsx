@@ -177,7 +177,7 @@ export default function Home() {
                   </span>
                   <span>
                     <b>Education</b>
-                    <small>degrees · courses · training</small>
+                    <small>university</small>
                   </span>
                 </div>
                 <ul className="cred-list">
@@ -202,7 +202,7 @@ export default function Home() {
                 </span>
                 <span>
                   <b>Certifications</b>
-                  <small>verified credentials</small>
+                  <small>certificates · courses</small>
                 </span>
               </div>
               <ul className="cred-list">

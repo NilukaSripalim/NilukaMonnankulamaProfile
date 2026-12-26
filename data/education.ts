@@ -5,10 +5,4 @@ export interface Education {
 }
 
 // Newest first.
-// PLACEHOLDERS — stand-in entries to preview the layout. Replace every one with your own before publishing.
-export const education: Education[] = [
-  { title: 'BSc (Hons) in your degree', detail: 'University name · 20XX — 20XX · Class · GPA' },
-  { title: 'Professional course name', detail: 'Institute name, City' },
-  { title: 'Industrial training', detail: 'Company name · 20XX — 20XX' },
-  { title: 'GCE Advanced Level — Stream', detail: 'School name, City' },
-]
+export const education: Education[] = [{ title: 'Computer Science', detail: 'University of Jaffna · 2012 — 2016' }]

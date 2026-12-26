@@ -40,7 +40,7 @@ Below are the key visual moments from the portfolio worth capturing or sharing.
 - Eyebrow: "Expertise"
 - Heading: "Skills & Technologies"
 - 5 cards in a responsive grid layout:
-  - *Test Automation* — Playwright, Selenium, Cypress, Appium
+  - *Test Automation* — Playwright, Cypress, Appium
   - *Languages & Frameworks* — TypeScript, JavaScript, Java, Python
   - *API & Integration Testing* — REST Assured, Postman, GraphQL, Contract Testing
   - *CI/CD & Cloud* — Jenkins, GitHub Actions, Docker, AWS

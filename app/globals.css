@@ -2255,6 +2255,29 @@ a.cred-item:hover .cred-go {
   }
 }
 
+/* Articles: a lighter band with full-colour thumbnails */
+#writing {
+  background: #1d1f26;
+}
+
+#writing .face {
+  background: #292c35;
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+#writing .face.back {
+  background: #30343e;
+  border-color: rgba(255, 255, 255, 0.28);
+}
+
+#writing .face .cover {
+  filter: none;
+}
+
+#writing :is(.num, .flip-hint, .topics) {
+  color: rgba(255, 255, 255, 0.72);
+}
+
 /* Projects: a small 2:1 illustration beside the title */
 .showcase .face .cover {
   width: 216px;

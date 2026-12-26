@@ -28,7 +28,7 @@ export default function FlipCards({ items, cta, showcase = false }: { items: Fli
   }, [flipped])
 
   return (
-    <div className={`projects${showcase ? ' showcase' : ''}`} data-hides-caption={showcase ? '' : undefined}>
+    <div className={`projects${showcase ? ' showcase' : ''}`} data-hides-caption="">
       {items.map((item, i) => (
         <a
           key={item.title}

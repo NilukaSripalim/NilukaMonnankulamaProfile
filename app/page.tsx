@@ -143,7 +143,9 @@ export default function Home() {
                       {step.note && <em> {step.note}</em>}
                     </b>
                     <span>{step.role}</span>
-                    <small>{step.period}</small>
+                    <small>
+                      {step.period} · {step.location}
+                    </small>
                   </a>
                 </li>
               ))}

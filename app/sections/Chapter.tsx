@@ -8,7 +8,7 @@ import { activeSectionIndex, stageState } from './motion'
 export default function Chapter() {
   const [stage, setStage] = useState(0)
   const ref = useRef<HTMLDivElement>(null)
-  // True while a glass card or content marked data-hides-caption is behind the caption, so the two never overlap.
+  // True while a heading, a glass card or content marked data-hides-caption is behind the caption, so the two never overlap.
   const [covered, setCovered] = useState(false)
 
   useEffect(() => {
@@ -22,7 +22,7 @@ export default function Chapter() {
       const box = ref.current?.getBoundingClientRect()
       setCovered(
         !!box &&
-          Array.from(document.querySelectorAll('[data-hides-caption], .glass:not(.term)')).some((el) => {
+          Array.from(document.querySelectorAll('[data-hides-caption], .block-head, .about-grid, .glass:not(.term)')).some((el) => {
             const r = el.getBoundingClientRect()
             return r.top < box.bottom && r.bottom > box.top - 12
           }),

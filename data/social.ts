@@ -8,6 +8,6 @@ export interface Social {
 
 export const social: Social = {
   linkedin: 'https://www.linkedin.com/in/niluka-sripali-monnankulama-076b59b0/',
-  github: 'https://github.com/nsmonnankulama',
+  github: 'https://github.com/NilukaSripalim',
   email: 'monnankulamans@gmail.com',
 }

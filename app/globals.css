@@ -902,52 +902,11 @@ p.lead.center {
   line-height: 1.4;
 }
 
-/* Simple totals linking to each section */
-.counts {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  width: 100%;
-  max-width: 968px;
-  margin: 56px auto 0;
-  border-block: 1px solid var(--line);
-  list-style: none;
-}
-
-.counts a {
-  display: flex;
-  align-items: baseline;
-  gap: 10px;
-  padding: 16px 0;
-  font-size: 14px;
-  color: var(--muted);
-  text-decoration: none;
-  transition: color 0.2s;
-}
-
-.counts b {
-  font-family: var(--serif);
-  font-size: 28px;
-  font-weight: 400;
-  line-height: 1;
-  color: var(--accent);
-}
-
-.counts a:hover,
-.counts a:focus-visible {
-  color: var(--accent-light);
-}
-
-@media (max-width: 700px) {
-  .counts {
-    grid-template-columns: 1fr 1fr;
-  }
-}
-
 /* Career strip: each bar is as long as the time spent in the role */
 .career {
   width: 100%;
-  max-width: 968px;
-  margin: 40px auto 0;
+  max-width: 992px;
+  margin: 56px auto 0;
 }
 
 .career-title {
@@ -2255,6 +2214,86 @@ a.cred-item:hover .cred-go {
   }
 }
 
+/* Skills: a light touch of colour per card, matching the project illustrations */
+.diagrams > .dg {
+  --tone: #5aa2ff;
+  background: radial-gradient(120% 90% at 0% 0%, color-mix(in srgb, var(--tone) 11%, transparent), transparent 60%), var(--glass);
+  border-color: color-mix(in srgb, var(--tone) 28%, transparent);
+}
+
+.diagrams > .dg:nth-child(2) {
+  --tone: #f2a541;
+}
+
+.diagrams > .dg:nth-child(3) {
+  --tone: #35c6d8;
+}
+
+.diagrams > .dg:nth-child(4) {
+  --tone: #a98bff;
+}
+
+.diagrams > .dg:nth-child(5) {
+  --tone: #3ecf9a;
+}
+
+.diagrams .dg-ico {
+  color: var(--tone);
+  background: color-mix(in srgb, var(--tone) 12%, transparent);
+  border-color: color-mix(in srgb, var(--tone) 45%, transparent);
+}
+
+.diagrams .tag {
+  border-color: color-mix(in srgb, var(--tone) 38%, transparent);
+}
+
+.diagrams .tag.hub {
+  border-color: var(--tone);
+  box-shadow: 0 0 0 5px color-mix(in srgb, var(--tone) 8%, transparent), 0 0 28px color-mix(in srgb, var(--tone) 24%, transparent);
+}
+
+.diagrams .tag.is-lit,
+.diagrams .tag:hover {
+  border-color: var(--tone);
+}
+
+.diagrams .group-box {
+  border-color: color-mix(in srgb, var(--tone) 35%, transparent);
+}
+
+.diagrams .group-label {
+  background: #101013;
+}
+
+.diagrams .wire {
+  stroke: color-mix(in srgb, var(--tone) 45%, transparent);
+}
+
+.diagrams .wire-flow {
+  stroke: var(--tone);
+  opacity: 0.9;
+}
+
+.diagrams .wire-end {
+  fill: var(--tone);
+}
+
+.diagrams .has-focus .wire {
+  stroke: color-mix(in srgb, var(--tone) 15%, transparent);
+}
+
+.diagrams .has-focus .wire-flow {
+  opacity: 0.15;
+}
+
+.diagrams .dg-wires .wire.is-lit {
+  stroke: var(--tone);
+}
+
+.diagrams .dg-wires .wire-flow.is-lit {
+  opacity: 1;
+}
+
 /* Articles: a lighter band with full-colour thumbnails */
 #writing {
   background: #1d1f26;
@@ -2408,4 +2447,81 @@ a.cred-item:hover .cred-go {
   .status.live {
     text-shadow: none;
   }
+}
+
+/* ---------- Glass look ---------- */
+
+/* Soft colour behind each section, so the see-through cards have something to pick up */
+#about {
+  background:
+    radial-gradient(42vw 34vw at 88% 18%, rgba(201, 169, 110, 0.13), transparent 70%),
+    radial-gradient(40vw 32vw at 6% 90%, rgba(90, 162, 255, 0.1), transparent 70%), var(--bg-alt);
+}
+
+#skills {
+  background:
+    radial-gradient(46vw 40vw at 96% 28%, rgba(169, 139, 255, 0.13), transparent 70%),
+    radial-gradient(46vw 40vw at 2% 72%, rgba(53, 198, 216, 0.11), transparent 70%), var(--bg);
+}
+
+#experience {
+  background:
+    radial-gradient(44vw 38vw at 4% 26%, rgba(201, 169, 110, 0.13), transparent 70%),
+    radial-gradient(44vw 38vw at 98% 76%, rgba(90, 162, 255, 0.11), transparent 70%), var(--bg-alt);
+}
+
+#credentials {
+  background:
+    radial-gradient(42vw 34vw at 94% 30%, rgba(62, 207, 154, 0.1), transparent 70%),
+    radial-gradient(42vw 34vw at 6% 84%, rgba(201, 169, 110, 0.12), transparent 70%), var(--bg);
+}
+
+#projects {
+  background:
+    radial-gradient(44vw 36vw at 4% 34%, rgba(90, 162, 255, 0.13), transparent 70%),
+    radial-gradient(44vw 36vw at 96% 82%, rgba(169, 139, 255, 0.12), transparent 70%), var(--bg-alt);
+}
+
+#writing {
+  background:
+    radial-gradient(48vw 40vw at 96% 16%, rgba(90, 162, 255, 0.16), transparent 70%),
+    radial-gradient(48vw 40vw at 2% 80%, rgba(169, 139, 255, 0.14), transparent 70%), #1d1f26;
+}
+
+/* The panes: see-through, brighter towards the top-left, with a lit top edge */
+section:not(#home) .glass,
+section .face,
+#writing .face,
+#about .stats {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.03) 45%, rgba(255, 255, 255, 0.055));
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16), 0 18px 40px -22px rgba(0, 0, 0, 0.8);
+}
+
+section .face.back,
+#writing .face.back {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0.06));
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+#skills .diagrams > .dg {
+  background:
+    radial-gradient(120% 90% at 0% 0%, color-mix(in srgb, var(--tone) 15%, transparent), transparent 60%),
+    linear-gradient(145deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.025) 50%, rgba(255, 255, 255, 0.045));
+  border-color: color-mix(in srgb, var(--tone) 32%, transparent);
+}
+
+#about .stats {
+  padding: 30px 32px;
+  border-radius: 18px;
+}
+
+#about .about-links a {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 10px;
+}
+
+#about .about-links a:hover,
+#about .about-links a:focus-visible {
+  background: rgba(201, 169, 110, 0.14);
 }

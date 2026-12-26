@@ -1,11 +1,18 @@
 import type { Metadata } from 'next'
-import { Inter, Instrument_Serif, JetBrains_Mono } from 'next/font/google'
+import localFont from 'next/font/local'
 import { siteUrl } from '@/lib/site'
 import './globals.css'
 
-const sans = Inter({ subsets: ['latin'], weight: ['300', '400', '500'], variable: '--font-sans' })
-const serif = Instrument_Serif({ subsets: ['latin'], weight: '400', style: ['normal', 'italic'], variable: '--font-serif' })
-const mono = JetBrains_Mono({ subsets: ['latin'], variable: '--font-mono' })
+// Fonts are stored in app/fonts, so builds don't depend on downloading them from Google.
+const sans = localFont({ src: './fonts/inter-latin-wght-normal.woff2', weight: '100 900', variable: '--font-sans' })
+const serif = localFont({
+  src: [
+    { path: './fonts/instrument-serif-latin-400-normal.woff2', weight: '400', style: 'normal' },
+    { path: './fonts/instrument-serif-latin-400-italic.woff2', weight: '400', style: 'italic' },
+  ],
+  variable: '--font-serif',
+})
+const mono = localFont({ src: './fonts/jetbrains-mono-latin-wght-normal.woff2', weight: '100 800', variable: '--font-mono' })
 
 export const metadata: Metadata = {
   title: 'Niluka Monnankulama — QA Automation Lead | SDET | Quality Engineering',

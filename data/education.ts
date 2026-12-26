@@ -5,4 +5,9 @@ export interface Education {
 }
 
 // Newest first.
-export const education: Education[] = [{ title: 'Computer Science', detail: 'University of Jaffna · 2012 — 2016' }]
+export const education: Education[] = [
+  {
+    title: 'Bachelor of Information and Communication Technology',
+    detail: 'University of Jaffna · 2010 — 2015',
+  },
+]

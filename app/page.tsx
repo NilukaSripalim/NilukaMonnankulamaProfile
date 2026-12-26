@@ -6,6 +6,7 @@ import { projects } from '../data/projects'
 import { certifications } from '../data/certifications'
 import { articles, mediumUrl } from '../data/writing'
 import { education } from '../data/education'
+import { achievements } from '../data/achievements'
 import Chapter from './sections/Chapter'
 import Effects from './sections/Effects'
 import HeroVideo from './sections/HeroVideo'
@@ -165,7 +166,7 @@ export default function Home() {
               Background
             </p>
             <h2 data-reveal="1">
-              Education &amp; <em>Certifications</em>
+              Education, Certifications &amp; <em>Achievements</em>
             </h2>
           </div>
           <div className="twocol">
@@ -235,6 +236,31 @@ export default function Home() {
                     </li>
                   )
                 })}
+              </ul>
+            </div>
+            <div className="glass panel cred wide" data-reveal="2">
+              <div className="dg-head">
+                <span className="dg-ico">
+                  <Icon name="people" />
+                </span>
+                <span>
+                  <b>Achievements</b>
+                  <small>community · recognition</small>
+                </span>
+              </div>
+              <ul className="cred-list">
+                {achievements.map((item) => (
+                  <li className="cred-item" key={item.title}>
+                    <span className="cred-ico" aria-hidden="true">
+                      <Icon name="award" />
+                    </span>
+                    <span className="cred-text">
+                      <b>{item.title}</b>
+                      <span>{item.detail}</span>
+                      <span>{item.summary}</span>
+                    </span>
+                  </li>
+                ))}
               </ul>
             </div>
           </div>

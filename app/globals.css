@@ -1878,7 +1878,8 @@ a.cred-item:hover .cred-go {
   transform: translate(2px, -2px);
 }
 
-.twocol > :only-child {
+.twocol > :only-child,
+.twocol > .wide {
   grid-column: 1 / -1;
 }
 

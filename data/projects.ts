@@ -40,7 +40,7 @@ export const projects: Project[] = [
   {
     title: 'IAM Security Automation Platform (DAST Pipeline with ZAP & Cypress Proxy)',
     description:
-      'DAST security pipeline for WSO2 IAM — automated ZAP scanning with Cypress proxy, PII detection, and branded HTML reports.',
+      'A DAST security pipeline for WSO2 IAM — automated ZAP scanning through a Cypress proxy, PII detection, and branded HTML reports.',
     tags: ['Cypress', 'OWASP ZAP', 'TypeScript'],
     github: 'https://github.com/NilukaSripalim/iam-shield-dast',
   },

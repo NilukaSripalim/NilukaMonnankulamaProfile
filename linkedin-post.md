@@ -8,6 +8,6 @@ The site pulls in my LinkedIn, GitHub, projects, and resume. The skills section 
 
 I learned a ton building this — about animation, about layout, about how code and design meet. And honestly, I'm proud of how it turned out.
 
-🔗 https://portfolio-niluka-sripali-monnankulama-076b59b0.vercel.app
+🔗 https://niluka-monnankulama-profile.vercel.app
 
 If you're in QA, engineering, or just someone who builds things — I'd love to hear what you think.

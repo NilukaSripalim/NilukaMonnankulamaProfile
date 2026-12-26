@@ -2255,51 +2255,32 @@ a.cred-item:hover .cred-go {
   }
 }
 
-/* Projects with a wide illustration: two large cards, then three smaller ones */
-.showcase .face.front {
-  flex-direction: column;
-  align-items: stretch;
-  gap: 0;
-  padding: 0;
-  overflow: hidden;
-}
-
+/* Projects: a small 2:1 illustration beside the title */
 .showcase .face .cover {
-  width: 100%;
+  width: 216px;
   height: auto;
   aspect-ratio: 2 / 1;
-  border: 0;
-  border-bottom: 1px solid var(--line);
-  border-radius: 0;
   filter: none;
 }
 
-.showcase .front-text {
-  padding: 18px 20px 20px;
-}
-
-.showcase .face.back {
-  gap: 16px;
-  padding: 24px;
-}
-
 .showcase .face p {
-  font-size: 15px;
-  line-height: 1.6;
-  -webkit-line-clamp: 7;
+  -webkit-line-clamp: 6;
 }
 
-@media (min-width: 901px) and (min-aspect-ratio: 1) {
-  .projects.showcase {
-    grid-template-columns: repeat(6, minmax(0, 1fr));
-  }
+/* An odd last card fills the row instead of leaving a gap */
+.showcase .flip:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
 
-  .showcase .flip {
-    grid-column: span 2;
+@media (max-width: 1100px) {
+  .showcase .face .cover {
+    width: 160px;
   }
+}
 
-  .showcase .flip:nth-child(-n + 2) {
-    grid-column: span 3;
+@media (max-width: 520px) {
+  .showcase .face .cover {
+    width: 116px;
   }
 }
 

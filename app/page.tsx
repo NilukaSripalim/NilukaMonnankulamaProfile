@@ -328,7 +328,7 @@ export default function Home() {
               image: project.image,
             }))}
           />
-          <p className="more" data-reveal="">
+          <p className="more" data-reveal="" data-hides-caption="">
             <a href={social.github} {...ext}>
               All repositories ↗
             </a>
@@ -355,7 +355,7 @@ export default function Home() {
               image: article.image,
             }))}
           />
-          <p className="more" data-reveal="">
+          <p className="more" data-reveal="" data-hides-caption="">
             <a href={mediumUrl} {...ext}>
               All articles ↗
             </a>

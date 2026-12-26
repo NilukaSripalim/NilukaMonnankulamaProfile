@@ -318,12 +318,14 @@ export default function Home() {
           </div>
           <FlipCards
             cta="Code ↗"
+            showcase
             items={projects.map((project, i) => ({
               url: project.github ?? project.live ?? social.github,
               label: `${String(i + 1).padStart(2, '0')} · ${project.tags[0]}`,
               title: project.title,
               summary: project.description,
               topics: project.tags.join(' · '),
+              image: project.image,
             }))}
           />
           <p className="more" data-reveal="">

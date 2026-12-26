@@ -10,12 +10,12 @@ export interface FlipItem {
   title: string
   summary: string
   topics: string
-  /** Optional square thumbnail on the card front. */
+  /** Optional picture on the card front: a square thumbnail, or a wide banner in a showcase. */
   image?: string
 }
 
 /** Cards that flip on hover; on touch, the first tap flips and the second follows the link. */
-export default function FlipCards({ items, cta }: { items: FlipItem[]; cta: string }) {
+export default function FlipCards({ items, cta, showcase = false }: { items: FlipItem[]; cta: string; showcase?: boolean }) {
   const [flipped, setFlipped] = useState<number | null>(null)
 
   useEffect(() => {
@@ -28,7 +28,7 @@ export default function FlipCards({ items, cta }: { items: FlipItem[]; cta: stri
   }, [flipped])
 
   return (
-    <div className="projects">
+    <div className={`projects${showcase ? ' showcase' : ''}`} data-hides-caption={showcase ? '' : undefined}>
       {items.map((item, i) => (
         <a
           key={item.title}
@@ -45,7 +45,7 @@ export default function FlipCards({ items, cta }: { items: FlipItem[]; cta: stri
         >
           <div className="flip-inner">
             <div className="face front">
-              {item.image && <Image className="cover" src={item.image} alt="" width={80} height={80} />}
+              {item.image && <Image className="cover" src={item.image} alt="" width={showcase ? 800 : 80} height={showcase ? 400 : 80} />}
               <div className="front-text">
                 <span className="num">{item.label}</span>
                 <h3>{item.title}</h3>

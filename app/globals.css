@@ -2255,6 +2255,54 @@ a.cred-item:hover .cred-go {
   }
 }
 
+/* Projects with a wide illustration: two large cards, then three smaller ones */
+.showcase .face.front {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.showcase .face .cover {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 1;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  filter: none;
+}
+
+.showcase .front-text {
+  padding: 18px 20px 20px;
+}
+
+.showcase .face.back {
+  gap: 16px;
+  padding: 24px;
+}
+
+.showcase .face p {
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-line-clamp: 7;
+}
+
+@media (min-width: 901px) and (min-aspect-ratio: 1) {
+  .projects.showcase {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  .showcase .flip {
+    grid-column: span 2;
+  }
+
+  .showcase .flip:nth-child(-n + 2) {
+    grid-column: span 3;
+  }
+}
+
 .more {
   margin-top: 20px;
   font-size: 13px;

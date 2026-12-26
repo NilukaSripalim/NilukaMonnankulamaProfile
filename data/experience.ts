@@ -14,11 +14,11 @@ export interface Role {
 // Newest first. Dates and titles match LinkedIn.
 export const experience: Role[] = [
   {
-    host: 'qa.wso2.iam',
+    host: 'qa.choreolabs.iam',
     live: true,
     period: 'May 2022 — Present',
     title: 'Associate Technical Lead',
-    org: 'WSO2 / Choreo Labs',
+    org: 'Choreo Labs (formerly WSO2)',
     summary:
       'Leading QA strategy and quality engineering for identity & access management (IAM) products.',
     highlights: [
@@ -33,10 +33,10 @@ export const experience: Role[] = [
     icon: 'shield',
   },
   {
-    host: 'iam.wso2',
+    host: 'iam.choreolabs',
     period: 'Jun 2018 — Apr 2022',
     title: 'Software Engineer → Senior Software Engineer',
-    org: 'WSO2 / Choreo Labs',
+    org: 'Choreo Labs (formerly WSO2)',
     summary: 'Worked on WSO2 identity & access management products and was promoted to Senior Software Engineer in November 2020.',
     highlights: [
       'Worked on single sign-on with SAML2 and OpenID Connect, identity federation and multi-factor authentication.',

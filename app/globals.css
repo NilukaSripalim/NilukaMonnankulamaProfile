@@ -902,11 +902,52 @@ p.lead.center {
   line-height: 1.4;
 }
 
+/* Simple totals linking to each section */
+.counts {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  width: 100%;
+  max-width: 968px;
+  margin: 56px auto 0;
+  border-block: 1px solid var(--line);
+  list-style: none;
+}
+
+.counts a {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 16px 0;
+  font-size: 14px;
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.counts b {
+  font-family: var(--serif);
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1;
+  color: var(--accent);
+}
+
+.counts a:hover,
+.counts a:focus-visible {
+  color: var(--accent-light);
+}
+
+@media (max-width: 700px) {
+  .counts {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
 /* Career strip: each bar is as long as the time spent in the role */
 .career {
   width: 100%;
   max-width: 968px;
-  margin: 56px auto 0;
+  margin: 40px auto 0;
 }
 
 .career-title {
@@ -965,6 +1006,13 @@ p.lead.center {
   font-size: 24px;
   font-weight: 400;
   line-height: 1.2;
+}
+
+.career b em {
+  font-family: var(--font-sans), Inter, sans-serif;
+  font-size: 13px;
+  font-style: normal;
+  color: var(--muted);
 }
 
 .career span,

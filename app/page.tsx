@@ -40,6 +40,14 @@ const terminalScript: TerminalStep[] = [
 
 const INTRO_VIDEO = '/hero-video.mp4'
 
+// Simple totals under the About text, counted from the data so they stay correct.
+const counts = [
+  { href: '#projects', label: 'Projects', value: projects.length },
+  { href: '#writing', label: 'Articles', value: articles.length },
+  { href: '#credentials', label: 'Certifications', value: certifications.length },
+  { href: '#experience', label: 'Companies', value: career.length },
+]
+
 const longestStep = Math.max(...career.map((step) => step.months))
 
 const ext = { target: '_blank', rel: 'noopener noreferrer' } as const
@@ -131,6 +139,15 @@ export default function Home() {
               ))}
             </div>
           </div>
+          <ul className="counts" data-reveal="1" data-hides-caption="">
+            {counts.map((item) => (
+              <li key={item.label}>
+                <a href={item.href}>
+                  <b>{item.value}</b> {item.label}
+                </a>
+              </li>
+            ))}
+          </ul>
           <div className="career" data-reveal="1" data-hides-caption="">
             <p className="career-title">Where I&apos;ve worked</p>
             <ol>
@@ -138,7 +155,10 @@ export default function Home() {
                 <li key={step.period} className={step.current ? 'now' : undefined} style={{ flexGrow: step.months }}>
                   <a href="#experience">
                     <i aria-hidden="true" style={{ '--share': step.months / longestStep } as React.CSSProperties} />
-                    <b>{step.org}</b>
+                    <b>
+                      {step.org}
+                      {step.note && <em> {step.note}</em>}
+                    </b>
                     <span>{step.role}</span>
                     <small>{step.period}</small>
                   </a>

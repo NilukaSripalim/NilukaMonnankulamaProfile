@@ -1,5 +1,7 @@
 export interface CareerStep {
   org: string
+  /** Shown small after the name, e.g. a former company name. */
+  note?: string
   role: string
   period: string
   /** Length of the step in months; sets the width of its bar. */
@@ -10,6 +12,12 @@ export interface CareerStep {
 // Oldest first, so the strip reads left to right. Dates match data/experience.ts.
 export const career: CareerStep[] = [
   { org: 'Virtusa', role: 'Senior Software Engineer', period: '2016 — 2018', months: 26 },
-  { org: 'WSO2', role: 'Senior Software Engineer', period: '2018 — 2022', months: 47 },
-  { org: 'WSO2 / Choreo Labs', role: 'Associate Technical Lead', period: '2022 — Present', months: 56, current: true },
+  {
+    org: 'Choreo Labs',
+    note: 'formerly WSO2',
+    role: 'Software Engineer → Associate Technical Lead',
+    period: '2018 — Present',
+    months: 103,
+    current: true,
+  },
 ]
